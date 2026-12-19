@@ -3,7 +3,7 @@
   "projects": {
     "predimbds": {
       "totalLinesAdded": 92,
-      "totalLinesRemoved": 0,
+      "totalLinesRemoved": 8,
       "totalActiveTime": 4,
       "files": {
         "/home/sfak55/predimbds/app/main.py": [
@@ -34,6 +34,20 @@
             },
             "duration": 1,
             "language": "py"
+          },
+          {
+            "timestamp": "2026-12-19T14:17:17.356Z",
+            "fileName": "/home/sfak55/predimbds/app/main.py",
+            "fileType": ".py",
+            "linesAdded": 0,
+            "linesRemoved": 3,
+            "projectName": "predimbds",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "py"
           }
         ],
         "/home/sfak55/predimbds/tests/test_api.py": [
@@ -63,6 +77,20 @@
               "removed": []
             },
             "duration": 1,
+            "language": "py"
+          },
+          {
+            "timestamp": "2026-12-19T14:17:17.390Z",
+            "fileName": "/home/sfak55/predimbds/tests/test_api.py",
+            "fileType": ".py",
+            "linesAdded": 0,
+            "linesRemoved": 5,
+            "projectName": "predimbds",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
             "language": "py"
           }
         ]
