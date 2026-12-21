@@ -33,6 +33,116 @@
         "/mnt/Data/data/project_faceguard/face_recognize/web/.env"
       ],
       "averageChangeSize": 1
+    },
+    "prevision-reappro-rossmann": {
+      "totalLinesAdded": 252,
+      "totalLinesRemoved": 0,
+      "totalActiveTime": 5,
+      "files": {
+        "/home/sfak55/prevision-reappro-rossmann/config/forecast.yaml": [
+          {
+            "timestamp": "2026-12-21T11:47:11.006Z",
+            "fileName": "/home/sfak55/prevision-reappro-rossmann/config/forecast.yaml",
+            "fileType": ".yaml",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "prevision-reappro-rossmann",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "yaml"
+          },
+          {
+            "timestamp": "2026-12-21T11:47:12.647Z",
+            "fileName": "/home/sfak55/prevision-reappro-rossmann/config/forecast.yaml",
+            "fileType": ".yaml",
+            "linesAdded": 38,
+            "linesRemoved": 0,
+            "projectName": "prevision-reappro-rossmann",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "yaml"
+          }
+        ],
+        "/home/sfak55/prevision-reappro-rossmann/src/evaluation.py": [
+          {
+            "timestamp": "2026-12-21T11:47:57.377Z",
+            "fileName": "/home/sfak55/prevision-reappro-rossmann/src/evaluation.py",
+            "fileType": ".py",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "prevision-reappro-rossmann",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "py"
+          },
+          {
+            "timestamp": "2026-12-21T11:47:58.855Z",
+            "fileName": "/home/sfak55/prevision-reappro-rossmann/src/evaluation.py",
+            "fileType": ".py",
+            "linesAdded": 181,
+            "linesRemoved": 0,
+            "projectName": "prevision-reappro-rossmann",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "py"
+          }
+        ],
+        "/home/sfak55/prevision-reappro-rossmann/tests/test_evaluation.py": [
+          {
+            "timestamp": "2026-12-21T11:48:33.862Z",
+            "fileName": "/home/sfak55/prevision-reappro-rossmann/tests/test_evaluation.py",
+            "fileType": ".py",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "prevision-reappro-rossmann",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "py"
+          },
+          {
+            "timestamp": "2026-12-21T11:48:36.261Z",
+            "fileName": "/home/sfak55/prevision-reappro-rossmann/tests/test_evaluation.py",
+            "fileType": ".py",
+            "linesAdded": 30,
+            "linesRemoved": 0,
+            "projectName": "prevision-reappro-rossmann",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "py"
+          }
+        ]
+      },
+      "languageStats": {
+        "yaml": 1,
+        "py": 4
+      },
+      "changeFrequency": {
+        "11": 5
+      },
+      "topFiles": [
+        "/home/sfak55/prevision-reappro-rossmann/config/forecast.yaml",
+        "/home/sfak55/prevision-reappro-rossmann/src/evaluation.py",
+        "/home/sfak55/prevision-reappro-rossmann/tests/test_evaluation.py"
+      ],
+      "averageChangeSize": 42
     }
   },
   "totalActiveTime": 0,
