@@ -33,6 +33,779 @@
         "/mnt/Data/mon-dashboard/.env"
       ],
       "averageChangeSize": 39
+    },
+    "Trackers_app": {
+      "totalLinesAdded": 3944,
+      "totalLinesRemoved": 0,
+      "totalActiveTime": 46,
+      "files": {
+        "/home/sfak55/.config/Code/User/settings.json": [
+          {
+            "timestamp": "2026-12-22T22:25:31.293Z",
+            "fileName": "/home/sfak55/.config/Code/User/settings.json",
+            "fileType": ".json",
+            "linesAdded": 22,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "json"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/screens/modify_task_screen.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.294Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/screens/modify_task_screen.dart",
+            "fileType": ".dart",
+            "linesAdded": 83,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/utils/extensions.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.280Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/utils/extensions.dart",
+            "fileType": ".dart",
+            "linesAdded": 17,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/main.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.250Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/main.dart",
+            "fileType": ".dart",
+            "linesAdded": 20,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/config/routes/route_location.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.220Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/config/routes/route_location.dart",
+            "fileType": ".dart",
+            "linesAdded": 13,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/screens/ai_chat_screen.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.187Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/screens/ai_chat_screen.dart",
+            "fileType": ".dart",
+            "linesAdded": 279,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/screens/create_task_screen.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.157Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/screens/create_task_screen.dart",
+            "fileType": ".dart",
+            "linesAdded": 52,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/screens/calendar_screen.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.124Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/screens/calendar_screen.dart",
+            "fileType": ".dart",
+            "linesAdded": 138,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/screens/search_screen.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.094Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/screens/search_screen.dart",
+            "fileType": ".dart",
+            "linesAdded": 88,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/screens/home_screen.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.062Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/screens/home_screen.dart",
+            "fileType": ".dart",
+            "linesAdded": 331,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/screens/focus_screen.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.025Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/screens/focus_screen.dart",
+            "fileType": ".dart",
+            "linesAdded": 207,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/pubspec.yaml": [
+          {
+            "timestamp": "2026-12-22T22:25:53.620Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/pubspec.yaml",
+            "fileType": ".yaml",
+            "linesAdded": 111,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "yaml"
+          },
+          {
+            "timestamp": "2026-12-22T22:26:03.048Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/pubspec.yaml",
+            "fileType": ".yaml",
+            "linesAdded": 1,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "yaml"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/test/widgets/components_test.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:53.572Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/test/widgets/components_test.dart",
+            "fileType": ".dart",
+            "linesAdded": 75,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/test/helpers_test.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:53.556Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/test/helpers_test.dart",
+            "fileType": ".dart",
+            "linesAdded": 42,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/test/screens/task_flow_test.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:53.527Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/test/screens/task_flow_test.dart",
+            "fileType": ".dart",
+            "linesAdded": 166,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/test/theme/contrast_test.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:53.493Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/test/theme/contrast_test.dart",
+            "fileType": ".dart",
+            "linesAdded": 60,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/test/screens/task_form_test.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:53.458Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/test/screens/task_form_test.dart",
+            "fileType": ".dart",
+            "linesAdded": 78,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/test/screens/activity_focus_test.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:53.421Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/test/screens/activity_focus_test.dart",
+            "fileType": ".dart",
+            "linesAdded": 77,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/picker_button.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:53.378Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/picker_button.dart",
+            "fileType": ".dart",
+            "linesAdded": 67,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/section_header.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:53.337Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/section_header.dart",
+            "fileType": ".dart",
+            "linesAdded": 45,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/app_card.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:53.292Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/app_card.dart",
+            "fileType": ".dart",
+            "linesAdded": 47,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/task_form.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:53.247Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/task_form.dart",
+            "fileType": ".dart",
+            "linesAdded": 222,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/empty_state.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:53.196Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/empty_state.dart",
+            "fileType": ".dart",
+            "linesAdded": 45,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/category_icon.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:53.154Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/category_icon.dart",
+            "fileType": ".dart",
+            "linesAdded": 29,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/activity_heatmap.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:53.109Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/activity_heatmap.dart",
+            "fileType": ".dart",
+            "linesAdded": 194,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/app_button.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:53.053Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/app_button.dart",
+            "fileType": ".dart",
+            "linesAdded": 45,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/task_card.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:53.029Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/task_card.dart",
+            "fileType": ".dart",
+            "linesAdded": 108,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/activity_view.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.963Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/activity_view.dart",
+            "fileType": ".dart",
+            "linesAdded": 193,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/category_chip.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.943Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/category_chip.dart",
+            "fileType": ".dart",
+            "linesAdded": 37,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/app_badge.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.898Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/widgets/app_badge.dart",
+            "fileType": ".dart",
+            "linesAdded": 51,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/providers/task/task_notifier.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.858Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/providers/task/task_notifier.dart",
+            "fileType": ".dart",
+            "linesAdded": 118,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/providers/theme_provider.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.814Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/providers/theme_provider.dart",
+            "fileType": ".dart",
+            "linesAdded": 46,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/app/trackers_app.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.779Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/app/trackers_app.dart",
+            "fileType": ".dart",
+            "linesAdded": 36,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/utils/activity_stats.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.747Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/utils/activity_stats.dart",
+            "fileType": ".dart",
+            "linesAdded": 85,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/utils/task_actions.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.717Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/utils/task_actions.dart",
+            "fileType": ".dart",
+            "linesAdded": 94,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/utils/helpers.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.683Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/utils/helpers.dart",
+            "fileType": ".dart",
+            "linesAdded": 67,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/utils/db_keys.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.653Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/utils/db_keys.dart",
+            "fileType": ".dart",
+            "linesAdded": 18,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/utils/app_alert.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.622Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/utils/app_alert.dart",
+            "fileType": ".dart",
+            "linesAdded": 80,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/utils/day_plan.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.587Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/utils/day_plan.dart",
+            "fileType": ".dart",
+            "linesAdded": 41,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/utils/task_categories.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.536Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/utils/task_categories.dart",
+            "fileType": ".dart",
+            "linesAdded": 53,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/config/theme/dark_mode.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.500Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/config/theme/dark_mode.dart",
+            "fileType": ".dart",
+            "linesAdded": 25,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/config/theme/light_mode.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.485Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/config/theme/light_mode.dart",
+            "fileType": ".dart",
+            "linesAdded": 27,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/config/theme/base_theme.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.448Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/config/theme/base_theme.dart",
+            "fileType": ".dart",
+            "linesAdded": 126,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/config/theme/app_colors.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.407Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/config/theme/app_colors.dart",
+            "fileType": ".dart",
+            "linesAdded": 130,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/config/routes/app_routes.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.377Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/config/routes/app_routes.dart",
+            "fileType": ".dart",
+            "linesAdded": 39,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ],
+        "/home/sfak55/Téléchargements/Trackers_app/lib/utils/task_keys.dart": [
+          {
+            "timestamp": "2026-12-22T22:25:52.346Z",
+            "fileName": "/home/sfak55/Téléchargements/Trackers_app/lib/utils/task_keys.dart",
+            "fileType": ".dart",
+            "linesAdded": 16,
+            "linesRemoved": 0,
+            "projectName": "Trackers_app",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 1,
+            "language": "dart"
+          }
+        ]
+      },
+      "languageStats": {
+        "json": 0,
+        "dart": 44,
+        "yaml": 2
+      },
+      "changeFrequency": {
+        "22": 46
+      },
+      "topFiles": [
+        "/home/sfak55/Téléchargements/Trackers_app/pubspec.yaml",
+        "/home/sfak55/.config/Code/User/settings.json",
+        "/home/sfak55/Téléchargements/Trackers_app/lib/screens/modify_task_screen.dart",
+        "/home/sfak55/Téléchargements/Trackers_app/lib/utils/extensions.dart",
+        "/home/sfak55/Téléchargements/Trackers_app/lib/main.dart"
+      ],
+      "averageChangeSize": 83.91489361702128
     }
   },
   "totalActiveTime": 0,
